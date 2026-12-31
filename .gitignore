@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/test.py
+!/mmt/
+!/mmt/*.py
+!/configs/
+!/configs/evaluation.json
+!/splits/
+!/splits/*.csv
+!/tests/
+!/tests/test_protocol.py
